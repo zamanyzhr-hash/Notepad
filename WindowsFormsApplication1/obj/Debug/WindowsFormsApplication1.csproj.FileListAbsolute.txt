@@ -1,0 +1,9 @@
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe.config
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csprojResolveAssemblyReference.cache
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.GenerateResource.Cache
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe
+C:\Users\almas\Desktop\New folder\Notpad\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.pdb
